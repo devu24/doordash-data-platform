@@ -1,0 +1,37 @@
+
+# Data generation
+faker
+numpy
+pandas
+pyarrow
+
+# Database
+psycopg[binary]
+sqlalchemy
+
+# Kafka
+confluent-kafka
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# Data engineering
+pyspark==4.0.0
+delta-spark==4.0.0
+
+# Data quality and testing
+great-expectations
+pytest
+
+# Configuration and utilities
+python-dotenv
+requests
+pyyaml
+
+# Cloud and Azure
+azure-identity
+azure-storage-file-datalake
+azure-eventhub
+azure-keyvault-secrets

@@ -1,0 +1,11 @@
+
+.venv/
+__pycache__/
+.env
+*.pyc
+.pytest_cache/
+logs/
+.DS_Store
+
+data_generator/exports/
+.env

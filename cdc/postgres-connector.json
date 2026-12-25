@@ -1,0 +1,30 @@
+
+{
+  "name": "doordash-postgres-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "doordash_user",
+    "database.password": "local_dev_password",
+    "database.dbname": "doordash",
+
+    "topic.prefix": "doordash",
+
+    "plugin.name": "pgoutput",
+    "slot.name": "doordash_slot",
+    "publication.name": "doordash_publication",
+    "publication.autocreate.mode": "filtered",
+
+    "schema.include.list": "doordash",
+    "table.include.list": "doordash.customers,doordash.restaurants,doordash.drivers,doordash.orders,doordash.payments",
+
+    "snapshot.mode": "initial",
+    "tombstones.on.delete": "false",
+
+    "decimal.handling.mode": "string",
+    "time.precision.mode": "connect"
+  }
+}
